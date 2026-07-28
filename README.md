@@ -20,13 +20,15 @@ The main objectives of this analysis were to:
 ---
 
 ## 📈 Dashboard Preview
-![Dashboard Preview](./asset/overview.png)
+![Dashboard Preview](Dashboard.png)
 ---
 ![Dashboard Preview](./asset/guest_segment.png)
 
 ## 🗂 Dataset
 Source: Kaggle – eCommerce events history in electronics store [Dataset](https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-electronics-store/data)  
 
+The other datasets for this project is too large to host directly on GitHub.
+You can download it here: [Google Drive](https://drive.google.com/drive/folders/13_7sU5Pw0D7F-P4V_0pfG38DIpPWbtXQ?usp=sharing)
 ---
 
 ## 🛠 Tools Used
@@ -42,7 +44,7 @@ Source: Kaggle – eCommerce events history in electronics store [Dataset](https
 - `session_summary.csv`
 - `brand_abandonment.csv`
 - `category_abandonment.csv`
-- `Analysing Cart Abandonment.pdf`
+- `analyzing_cart_abandonment.pdf`
 
 ---
 
