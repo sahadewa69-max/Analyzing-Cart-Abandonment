@@ -20,9 +20,8 @@ The main objectives of this analysis were to:
 ---
 
 ## 📈 Dashboard Preview
-![Dashboard Preview](Dashboard.png)
+![Dashboard Preview](Dashboard01.png)
 ---
-![Dashboard Preview](./asset/guest_segment.png)
 
 ## 🗂 Dataset
 Source: Kaggle – eCommerce events history in electronics store [Dataset](https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-electronics-store/data)  
